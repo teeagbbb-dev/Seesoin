@@ -3,4 +3,5 @@ aiohttp
 google-play-scraper
 pycryptodome
 protobuf-decoder
-google
+protobuf
+
